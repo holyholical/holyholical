@@ -47,10 +47,6 @@ finding out what every abstraction I liked in TypeScript actually costs.
   />
 </picture>
 
-<!--
-Stats card is deliberately off. It renders "Total Stars: 0" and a low rank,
-which reads worse than showing nothing. Turn it back on once the numbers
-are worth showing:
+
 
 <img src="https://helio-github-stats.vercel.app/api?username=holyholical&custom_title=holyholical&theme=github_dark&title_color=2f80ed&text_color=ffffff&icon_color=4c71f2&ring_color=2f80ed&border_color=4c8eda&hide_border=false&border_radius=12&card_width=466&hide_rank=true&show_icons=true&include_all_commits=true&hide=stars&line_height=25&text_bold=true&number_format=short" />
--->
