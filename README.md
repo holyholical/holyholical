@@ -15,6 +15,8 @@ directly, and TypeScript things people actually click on. Most of it starts as
 Right now that means learning C properly. Allocators, pointer lifetimes, and
 finding out what every abstraction I liked in TypeScript actually costs.
 
+I also love to patch existing software so it fits my workflow :3 
+
 ### Work
 | | | |
 |---|---|---|
